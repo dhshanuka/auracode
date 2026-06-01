@@ -8,8 +8,22 @@ import { ArrowRight, BookOpen, Terminal, Code, Cpu, Award } from 'lucide-react';
 
 export default function LandingPage() {
   return (
-    <div className="flex flex-col min-h-screen bg-brand-dark overflow-hidden grid-bg">
+    <div className="flex flex-col min-h-screen bg-brand-dark overflow-hidden grid-bg relative">
       <Header />
+
+      {/* Futuristic Video Background */}
+      <div className="absolute top-0 left-0 w-full h-[640px] overflow-hidden -z-10">
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="object-cover w-full h-full opacity-20"
+        >
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-tunnel-of-futuristic-blue-lights-42205-large.mp4" type="video/mp4" />
+        </video>
+        <div className="absolute inset-0 bg-gradient-to-b from-brand-dark/10 via-brand-dark/65 to-brand-dark"></div>
+      </div>
 
       {/* Hero Section */}
       <section className="relative pt-20 pb-16 px-4 md:px-8 text-center flex flex-col items-center gap-6 max-w-5xl mx-auto z-10">
